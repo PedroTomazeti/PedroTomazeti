@@ -1,177 +1,61 @@
+![Pedro Tomazeti — Computer Engineer & Creator of ZETA READER](assets/profile-banner.png)
+
 # Pedro Lucas Tomazeti Fernandes
 
-### AI & Automation Engineer · Backend Python · Systems Integration
+**Computer Engineer · Backend Developer · Automation & AI Engineer**
 
-[LinkedIn](https://linkedin.com/in/pedro-lucas-tomazeti-fernandes-5a35b6320) · [GitHub](https://github.com/PedroTomazeti)
+I build software that connects technical design with real-world needs: from enterprise automation and intelligent integrations to products with a distinct identity of their own.
 
-I'm a **Computer Engineer** focused on building **automation systems, AI-powered solutions, backend applications, and integrations between business systems**.
+[LinkedIn](https://linkedin.com/in/pedro-lucas-tomazeti-fernandes-5a35b6320)
 
-My work combines **Python, Generative AI, AI Agents, workflow automation, APIs, RPA, databases, and enterprise systems** to turn complex and repetitive processes into reliable software solutions.
+## Flagship project — ZETA READER
 
-I have hands-on experience developing automations for **fiscal processes, ERP systems, document processing, WhatsApp-based workflows, business operations, and AI-powered applications**.
+**Creator and maintainer**
 
----
+> A personal digital library. Built by a fan, for fans.
 
-## 🚀 What I Build
+ZETA READER is a web application for organizing and reading manga, comics, graphic novels and books. I created it to bring the experience of collecting and reading physical editions into a personal digital library.
 
-* 🤖 **AI-powered applications** and autonomous agents
-* ⚙️ **Business process automation** and RPA
-* 🔗 **Backend systems and API integrations**
-* 🧠 **LLM-powered workflows and multimodal AI**
-* 🧾 **Fiscal and document automation**
-* 🏢 **ERP integrations and enterprise automation**
-* 📊 **Data processing and intelligent pipelines**
-* 🧬 **Machine Learning and computational intelligence**
+- Import and read PDF, CBZ, CBR and image collections.
+- Organize libraries, works, editions and custom collections.
+- Resume reading across devices, with bookmarks, highlights and personal notes.
+- Preserve file integrity and user privacy, with optional OCR during import.
+- Build for mobile, with customizable reading modes and gestures.
 
----
+**Engineering:** Modular Django architecture · PostgreSQL · Redis · Celery · TypeScript · PDF.js · Docker · Nginx · automated tests and GitHub Actions.
 
-## ⭐ Featured Projects
+**In active development:** personalized reading tools, a theme studio, PWA/offline reading and a future fan community.
 
-### 🤖 P.A.R.K.E.R.
+The source repository is private during development. I lead the product direction, architectural decisions, code review and hands-on validation, using AI-assisted development as part of my workflow.
 
-Personal AI assistant focused on intelligent interactions, automation and system integration.
+## Selected projects
 
-**Tech:** Python · LLMs · APIs · AI Agents
+| Project | Focus |
+| --- | --- |
+| **KADRIX** | Enterprise automations for fiscal documents, reporting, RPA and integrations with TOTVS Protheus. Proprietary components remain private. |
+| **P.A.R.K.E.R.** | Personal AI assistant, intelligent interactions and system integration. |
+| **Projeto Ótica** | WhatsApp customer service and sales automation, multimodal AI, OCR, ERP and payment integrations. |
+| **MarketingIA** | AI-assisted marketing workflows, content generation and voice processing. |
+| **EVOIMP** | Computational intelligence research: genetic algorithms for multilabel classification optimization, exploring Binary Relevance, Classifier Chains and Label Powerset. |
 
----
+## Engineering toolkit
 
-### 👓 Projeto Ótica
+| Area | Technologies |
+| --- | --- |
+| Backend & data | Python, Django, FastAPI, Flask, SQL, PostgreSQL, MySQL, SQL Server, Redis |
+| Automation & integration | n8n, Selenium, Requests, Pandas, REST APIs, webhooks, XML, PDF processing, TOTVS Protheus, Google Sheets API, WordPress API, Evolution API |
+| Artificial intelligence | OpenAI, Gemini, OpenRouter, Whisper, LangChain, RAG, AI agents, prompt engineering, machine learning |
+| Infrastructure | Docker, Docker Compose, Git, GitHub, GitHub Actions, Linux, AWS |
+| Embedded systems | ESP32, MQTT, LoRaWAN, LTE |
 
-An intelligent sales and customer-service ecosystem designed for optical businesses.
+## Professional experience & education
 
-The system combines **WhatsApp, multimodal AI, OCR/vision capabilities, Redis, ERP integration and payment processing** to automate the customer journey from prescription analysis to sales.
+I have developed solutions for fiscal and document automation (NF-e / NFS-e), ERP operations, automated reporting, data processing and integrations between internal and external systems. I approach these projects with an emphasis on reliability, maintainability and operational efficiency.
 
-**Tech:** n8n · Gemini · Redis · Evolution API · Bling · Asaas · AI
+**Bachelor's Degree in Computer Engineering** — Universidade Estadual do Maranhão (UEMA), 2020–2026.
 
----
-
-### 📣 MarketingIA
-
-AI-powered automation for marketing workflows and content generation.
-
-The project combines **AI agents, voice processing and generative AI** to automate the creation and organization of marketing content.
-
-**Tech:** n8n · AI Agents · Gemini · Whisper · OpenRouter
-
----
-
-### 🧾 KADRIX
-
-A collection of enterprise automation systems developed for real-world business operations.
-
-The ecosystem includes automation for **fiscal processes, document processing, ERP operations, service invoices, reporting and data integration with TOTVS Protheus**.
-
-Some components are proprietary and therefore cannot be publicly exposed, but the project represents a significant part of my professional experience with **Python automation, RPA and enterprise systems integration**.
-
-**Tech:** Python · Selenium · Docker · MySQL · TOTVS Protheus · XML · PDF · RPA
+My undergraduate research in computational intelligence culminated in EVOIMP, combining evolutionary computation with machine learning. My academic experience also includes IoT and embedded systems.
 
 ---
 
-### 🧬 EVOIMP
-
-Academic research project focused on **computational intelligence, evolutionary algorithms and Machine Learning optimization**.
-
-The project implements genetic algorithms with **elitism, crossover and mutation** to optimize multilabel classification models.
-
-It evaluates approaches such as:
-
-* Binary Relevance
-* Classifier Chains
-* Label Powerset
-
-**Tech:** Python · Machine Learning · Genetic Algorithms · Optimization · Data Processing
-
----
-
-## 🛠️ Tech Stack
-
-### Programming & Backend
-
-`Python` · `FastAPI` · `Flask` · `Django` · `SQL`
-
-### Artificial Intelligence
-
-`OpenAI` · `Gemini` · `OpenRouter` · `Whisper` · `LangChain` · `RAG` · `AI Agents` · `Prompt Engineering`
-
-### Automation & RPA
-
-`n8n` · `Selenium` · `Requests` · `Pandas` · `XML` · `PDF Processing`
-
-### APIs & Integrations
-
-`REST APIs` · `Webhooks` · `Google Sheets API` · `WordPress API` · `Evolution API`
-
-### Databases
-
-`PostgreSQL` · `SQL Server` · `MySQL` · `Redis`
-
-### DevOps & Infrastructure
-
-`Docker` · `Docker Compose` · `Git` · `GitHub` · `Linux` · `AWS`
-
-### IoT & Embedded Systems
-
-`ESP32` · `MQTT` · `LoRaWAN` · `LTE`
-
----
-
-## 💼 Professional Experience
-
-My professional experience is primarily focused on **automation and integration of real-world business processes**.
-
-I've developed solutions involving:
-
-* Fiscal document automation
-* NF-e / NFS-e processing
-* ERP automation with **TOTVS Protheus**
-* RPA using Selenium
-* Automated reports and document distribution
-* Spreadsheet and data processing
-* Python-based business automation
-* Integration between internal systems and external services
-
-This experience allows me to approach software development not only from a technical perspective, but also from the perspective of **business processes, reliability and operational efficiency**.
-
----
-
-## 🎓 Education
-
-**Bachelor's Degree in Computer Engineering**
-Universidade Estadual do Maranhão — UEMA
-
-**2020 — 2026**
-
-Academic background covering software engineering, artificial intelligence, computational intelligence, embedded systems, networks and computer science.
-
----
-
-## 🔬 Research & Engineering
-
-My academic background also includes experience with **IoT and embedded systems**, including ESP32-based prototypes, MQTT communication and studies involving LTE/LoRaWAN.
-
-My undergraduate research culminated in **EVOIMP**, combining evolutionary computation with Machine Learning optimization.
-
----
-
-## 📈 Areas of Interest
-
-I'm particularly interested in developing systems at the intersection of:
-
-**Artificial Intelligence × Automation × Backend × Systems Integration**
-
-with a focus on:
-
-* Intelligent automation
-* AI Agents
-* Generative AI
-* Multimodal AI
-* Backend engineering
-* Enterprise integrations
-* Distributed workflows
-* Computational intelligence
-* Software architecture
-
-
----
-
-> **Building software that turns complex processes into intelligent systems.**
+*Engineering systems. Building experiences.*
